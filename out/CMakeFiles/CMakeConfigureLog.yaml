@@ -1,0 +1,528 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/cmake/share/cmake-3.31/Modules/CMakeDetermineSystem.cmake:205 (message)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      The system is: Linux - 3.10.0-1160.el7.x86_64 - x86_64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/cmake/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/local/cmake/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/local/cmake/share/cmake-3.31/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /usr/bin/cc 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
+      
+      The C compiler identification is GNU, found in:
+        /home/webrtc-pro/xrtcserver_v2_16.1/out/CMakeFiles/3.31.0/CompilerIdC/a.out
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/cmake/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/local/cmake/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/local/cmake/share/cmake-3.31/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /usr/bin/c++ 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification is GNU, found in:
+        /home/webrtc-pro/xrtcserver_v2_16.1/out/CMakeFiles/3.31.0/CompilerIdCXX/a.out
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/local/cmake/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "/usr/local/cmake/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/home/webrtc-pro/xrtcserver_v2_16.1/out/CMakeFiles/CMakeScratch/TryCompile-5BrwQh"
+      binary: "/home/webrtc-pro/xrtcserver_v2_16.1/out/CMakeFiles/CMakeScratch/TryCompile-5BrwQh"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/webrtc-pro/xrtcserver_v2_16.1/out/CMakeFiles/CMakeScratch/TryCompile-5BrwQh'
+        
+        Run Build Command(s): /usr/local/cmake/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_5c0ef/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_5c0ef.dir/build.make CMakeFiles/cmTC_5c0ef.dir/build
+        gmake[1]: Entering directory `/home/webrtc-pro/xrtcserver_v2_16.1/out/CMakeFiles/CMakeScratch/TryCompile-5BrwQh'
+        Building C object CMakeFiles/cmTC_5c0ef.dir/CMakeCCompilerABI.c.o
+        /usr/bin/cc   -v -o CMakeFiles/cmTC_5c0ef.dir/CMakeCCompilerABI.c.o -c /usr/local/cmake/share/cmake-3.31/Modules/CMakeCCompilerABI.c
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/cc
+        Target: x86_64-pc-linux-gnu
+        Configured with: ../configure --prefix=/opt/gcc9 --disable-multilib --enable-languages=c,c++
+        Thread model: posix
+        gcc version 9.3.0 (GCC) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_5c0ef.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64'
+         /opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/cc1 -quiet -v /usr/local/cmake/share/cmake-3.31/Modules/CMakeCCompilerABI.c -quiet -dumpbase CMakeCCompilerABI.c -mtune=generic -march=x86-64 -auxbase-strip CMakeFiles/cmTC_5c0ef.dir/CMakeCCompilerABI.c.o -version -o /tmp/cc6e7IYk.s
+        GNU C17 (GCC) version 9.3.0 (x86_64-pc-linux-gnu)
+        	compiled by GNU C version 9.3.0, GMP version 6.0.0, MPFR version 3.1.1, MPC version 1.0.1, isl version none
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../../x86_64-pc-linux-gnu/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/include
+         /usr/local/include
+         /opt/gcc9/include
+         /opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/include-fixed
+         /usr/include
+        End of search list.
+        GNU C17 (GCC) version 9.3.0 (x86_64-pc-linux-gnu)
+        	compiled by GNU C version 9.3.0, GMP version 6.0.0, MPFR version 3.1.1, MPC version 1.0.1, isl version none
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        Compiler executable checksum: c52fb02b9f179b2b70f4393779b37e6b
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_5c0ef.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64'
+         as -v --64 -o CMakeFiles/cmTC_5c0ef.dir/CMakeCCompilerABI.c.o /tmp/cc6e7IYk.s
+        GNU assembler version 2.27 (x86_64-redhat-linux) using BFD version version 2.27-44.base.el7
+        COMPILER_PATH=/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/:/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/:/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/:/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/:/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/
+        LIBRARY_PATH=/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/:/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_5c0ef.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64'
+        Linking C executable cmTC_5c0ef
+        /usr/local/cmake/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5c0ef.dir/link.txt --verbose=1
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/cc
+        COLLECT_LTO_WRAPPER=/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/lto-wrapper
+        Target: x86_64-pc-linux-gnu
+        Configured with: ../configure --prefix=/opt/gcc9 --disable-multilib --enable-languages=c,c++
+        Thread model: posix
+        gcc version 9.3.0 (GCC) 
+        COMPILER_PATH=/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/:/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/:/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/:/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/:/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/
+        LIBRARY_PATH=/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/:/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_5c0ef' '-mtune=generic' '-march=x86-64'
+         /opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/collect2 -plugin /opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/liblto_plugin.so -plugin-opt=/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/cc34rTns.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_5c0ef /lib/../lib64/crt1.o /lib/../lib64/crti.o /opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/crtbegin.o -L/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0 -L/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../.. -v CMakeFiles/cmTC_5c0ef.dir/CMakeCCompilerABI.c.o -lgcc --as-needed -lgcc_s --no-as-needed -lc -lgcc --as-needed -lgcc_s --no-as-needed /opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/crtend.o /lib/../lib64/crtn.o
+        collect2 version 9.3.0
+        /usr/bin/ld -plugin /opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/liblto_plugin.so -plugin-opt=/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/cc34rTns.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_5c0ef /lib/../lib64/crt1.o /lib/../lib64/crti.o /opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/crtbegin.o -L/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0 -L/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../.. -v CMakeFiles/cmTC_5c0ef.dir/CMakeCCompilerABI.c.o -lgcc --as-needed -lgcc_s --no-as-needed -lc -lgcc --as-needed -lgcc_s --no-as-needed /opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/crtend.o /lib/../lib64/crtn.o
+        GNU ld version 2.27-44.base.el7
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_5c0ef' '-mtune=generic' '-march=x86-64'
+        /usr/bin/cc  -v -Wl,-v CMakeFiles/cmTC_5c0ef.dir/CMakeCCompilerABI.c.o -o cmTC_5c0ef
+        gmake[1]: Leaving directory `/home/webrtc-pro/xrtcserver_v2_16.1/out/CMakeFiles/CMakeScratch/TryCompile-5BrwQh'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/cmake/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:182 (message)"
+      - "/usr/local/cmake/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/include]
+          add: [/usr/local/include]
+          add: [/opt/gcc9/include]
+          add: [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/include-fixed]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/include] ==> [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/include]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/opt/gcc9/include] ==> [/opt/gcc9/include]
+        collapse include dir [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/include-fixed] ==> [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/include-fixed]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/include;/usr/local/include;/opt/gcc9/include;/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/include-fixed;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/cmake/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "/usr/local/cmake/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?))("|,| |$)]
+        ignore line: [Change Dir: '/home/webrtc-pro/xrtcserver_v2_16.1/out/CMakeFiles/CMakeScratch/TryCompile-5BrwQh']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/local/cmake/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_5c0ef/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_5c0ef.dir/build.make CMakeFiles/cmTC_5c0ef.dir/build]
+        ignore line: [gmake[1]: Entering directory `/home/webrtc-pro/xrtcserver_v2_16.1/out/CMakeFiles/CMakeScratch/TryCompile-5BrwQh']
+        ignore line: [Building C object CMakeFiles/cmTC_5c0ef.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/usr/bin/cc   -v -o CMakeFiles/cmTC_5c0ef.dir/CMakeCCompilerABI.c.o -c /usr/local/cmake/share/cmake-3.31/Modules/CMakeCCompilerABI.c]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/cc]
+        ignore line: [Target: x86_64-pc-linux-gnu]
+        ignore line: [Configured with: ../configure --prefix=/opt/gcc9 --disable-multilib --enable-languages=c c++]
+        ignore line: [Thread model: posix]
+        ignore line: [gcc version 9.3.0 (GCC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_5c0ef.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64']
+        ignore line: [ /opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/cc1 -quiet -v /usr/local/cmake/share/cmake-3.31/Modules/CMakeCCompilerABI.c -quiet -dumpbase CMakeCCompilerABI.c -mtune=generic -march=x86-64 -auxbase-strip CMakeFiles/cmTC_5c0ef.dir/CMakeCCompilerABI.c.o -version -o /tmp/cc6e7IYk.s]
+        ignore line: [GNU C17 (GCC) version 9.3.0 (x86_64-pc-linux-gnu)]
+        ignore line: [	compiled by GNU C version 9.3.0  GMP version 6.0.0  MPFR version 3.1.1  MPC version 1.0.1  isl version none]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../../x86_64-pc-linux-gnu/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /opt/gcc9/include]
+        ignore line: [ /opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/include-fixed]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [GNU C17 (GCC) version 9.3.0 (x86_64-pc-linux-gnu)]
+        ignore line: [	compiled by GNU C version 9.3.0  GMP version 6.0.0  MPFR version 3.1.1  MPC version 1.0.1  isl version none]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [Compiler executable checksum: c52fb02b9f179b2b70f4393779b37e6b]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_5c0ef.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_5c0ef.dir/CMakeCCompilerABI.c.o /tmp/cc6e7IYk.s]
+        ignore line: [GNU assembler version 2.27 (x86_64-redhat-linux) using BFD version version 2.27-44.base.el7]
+        ignore line: [COMPILER_PATH=/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/:/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/:/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/:/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/:/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/:/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_5c0ef.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64']
+        ignore line: [Linking C executable cmTC_5c0ef]
+        ignore line: [/usr/local/cmake/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5c0ef.dir/link.txt --verbose=1]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/cc]
+        ignore line: [COLLECT_LTO_WRAPPER=/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/lto-wrapper]
+        ignore line: [Target: x86_64-pc-linux-gnu]
+        ignore line: [Configured with: ../configure --prefix=/opt/gcc9 --disable-multilib --enable-languages=c c++]
+        ignore line: [Thread model: posix]
+        ignore line: [gcc version 9.3.0 (GCC) ]
+        ignore line: [COMPILER_PATH=/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/:/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/:/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/:/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/:/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/:/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_5c0ef' '-mtune=generic' '-march=x86-64']
+        link line: [ /opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/collect2 -plugin /opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/liblto_plugin.so -plugin-opt=/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/cc34rTns.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_5c0ef /lib/../lib64/crt1.o /lib/../lib64/crti.o /opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/crtbegin.o -L/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0 -L/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../.. -v CMakeFiles/cmTC_5c0ef.dir/CMakeCCompilerABI.c.o -lgcc --as-needed -lgcc_s --no-as-needed -lc -lgcc --as-needed -lgcc_s --no-as-needed /opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/crtend.o /lib/../lib64/crtn.o]
+          arg [/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/cc34rTns.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_5c0ef] ==> ignore
+          arg [/lib/../lib64/crt1.o] ==> obj [/lib/../lib64/crt1.o]
+          arg [/lib/../lib64/crti.o] ==> obj [/lib/../lib64/crti.o]
+          arg [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/crtbegin.o] ==> obj [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/crtbegin.o]
+          arg [-L/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0] ==> dir [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0]
+          arg [-L/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../../lib64] ==> dir [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../../lib64]
+          arg [-L/lib/../lib64] ==> dir [/lib/../lib64]
+          arg [-L/usr/lib/../lib64] ==> dir [/usr/lib/../lib64]
+          arg [-L/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../..] ==> dir [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../..]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_5c0ef.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [-lgcc] ==> lib [gcc]
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--no-as-needed] ==> ignore
+          arg [-lc] ==> lib [c]
+          arg [-lgcc] ==> lib [gcc]
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--no-as-needed] ==> ignore
+          arg [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/crtend.o] ==> obj [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/crtend.o]
+          arg [/lib/../lib64/crtn.o] ==> obj [/lib/../lib64/crtn.o]
+        ignore line: [collect2 version 9.3.0]
+        ignore line: [/usr/bin/ld -plugin /opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/liblto_plugin.so -plugin-opt=/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/cc34rTns.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_5c0ef /lib/../lib64/crt1.o /lib/../lib64/crti.o /opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/crtbegin.o -L/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0 -L/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../.. -v CMakeFiles/cmTC_5c0ef.dir/CMakeCCompilerABI.c.o -lgcc --as-needed -lgcc_s --no-as-needed -lc -lgcc --as-needed -lgcc_s --no-as-needed /opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/crtend.o /lib/../lib64/crtn.o]
+        linker tool for 'C': /usr/bin/ld
+        collapse obj [/lib/../lib64/crt1.o] ==> [/lib64/crt1.o]
+        collapse obj [/lib/../lib64/crti.o] ==> [/lib64/crti.o]
+        collapse obj [/lib/../lib64/crtn.o] ==> [/lib64/crtn.o]
+        collapse library dir [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0] ==> [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0]
+        collapse library dir [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../../lib64] ==> [/opt/gcc9/lib64]
+        collapse library dir [/lib/../lib64] ==> [/lib64]
+        collapse library dir [/usr/lib/../lib64] ==> [/usr/lib64]
+        collapse library dir [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../..] ==> [/opt/gcc9/lib]
+        implicit libs: [gcc;gcc_s;c;gcc;gcc_s]
+        implicit objs: [/lib64/crt1.o;/lib64/crti.o;/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/crtbegin.o;/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/crtend.o;/lib64/crtn.o]
+        implicit dirs: [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0;/opt/gcc9/lib64;/lib64;/usr/lib64;/opt/gcc9/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/cmake/share/cmake-3.31/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
+      - "/usr/local/cmake/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
+      - "/usr/local/cmake/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Running the C compiler's linker: "/usr/bin/ld" "-v"
+      GNU ld version 2.27-44.base.el7
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/local/cmake/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "/usr/local/cmake/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/home/webrtc-pro/xrtcserver_v2_16.1/out/CMakeFiles/CMakeScratch/TryCompile-kvQQBR"
+      binary: "/home/webrtc-pro/xrtcserver_v2_16.1/out/CMakeFiles/CMakeScratch/TryCompile-kvQQBR"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/webrtc-pro/xrtcserver_v2_16.1/out/CMakeFiles/CMakeScratch/TryCompile-kvQQBR'
+        
+        Run Build Command(s): /usr/local/cmake/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_2ecfd/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_2ecfd.dir/build.make CMakeFiles/cmTC_2ecfd.dir/build
+        gmake[1]: Entering directory `/home/webrtc-pro/xrtcserver_v2_16.1/out/CMakeFiles/CMakeScratch/TryCompile-kvQQBR'
+        Building CXX object CMakeFiles/cmTC_2ecfd.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/c++   -v -o CMakeFiles/cmTC_2ecfd.dir/CMakeCXXCompilerABI.cpp.o -c /usr/local/cmake/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/c++
+        Target: x86_64-pc-linux-gnu
+        Configured with: ../configure --prefix=/opt/gcc9 --disable-multilib --enable-languages=c,c++
+        Thread model: posix
+        gcc version 9.3.0 (GCC) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_2ecfd.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64'
+         /opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/cc1plus -quiet -v -D_GNU_SOURCE /usr/local/cmake/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpbase CMakeCXXCompilerABI.cpp -mtune=generic -march=x86-64 -auxbase-strip CMakeFiles/cmTC_2ecfd.dir/CMakeCXXCompilerABI.cpp.o -version -o /tmp/ccvd0GZD.s
+        GNU C++14 (GCC) version 9.3.0 (x86_64-pc-linux-gnu)
+        	compiled by GNU C version 9.3.0, GMP version 6.0.0, MPFR version 3.1.1, MPC version 1.0.1, isl version none
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/usr/include/local/SDL2"
+        ignoring duplicate directory "/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../../include/c++/9.3.0"
+        ignoring nonexistent directory "/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../../x86_64-pc-linux-gnu/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /opt/gcc9/include/c++/9.3.0/
+         .
+         /home/0voice/muduo
+         /opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../../include/c++/9.3.0/x86_64-pc-linux-gnu
+         /opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../../include/c++/9.3.0/backward
+         /opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/include
+         /usr/local/include
+         /opt/gcc9/include
+         /opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/include-fixed
+         /usr/include
+        End of search list.
+        GNU C++14 (GCC) version 9.3.0 (x86_64-pc-linux-gnu)
+        	compiled by GNU C version 9.3.0, GMP version 6.0.0, MPFR version 3.1.1, MPC version 1.0.1, isl version none
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        Compiler executable checksum: f3377dd21eb3a5dfdf5c1ec99c50b48f
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_2ecfd.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64'
+         as -v --64 -o CMakeFiles/cmTC_2ecfd.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccvd0GZD.s
+        GNU assembler version 2.27 (x86_64-redhat-linux) using BFD version version 2.27-44.base.el7
+        COMPILER_PATH=/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/:/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/:/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/:/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/:/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/
+        LIBRARY_PATH=/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/:/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_2ecfd.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64'
+        Linking CXX executable cmTC_2ecfd
+        /usr/local/cmake/bin/cmake -E cmake_link_script CMakeFiles/cmTC_2ecfd.dir/link.txt --verbose=1
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/c++
+        COLLECT_LTO_WRAPPER=/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/lto-wrapper
+        Target: x86_64-pc-linux-gnu
+        Configured with: ../configure --prefix=/opt/gcc9 --disable-multilib --enable-languages=c,c++
+        Thread model: posix
+        gcc version 9.3.0 (GCC) 
+        COMPILER_PATH=/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/:/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/:/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/:/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/:/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/
+        LIBRARY_PATH=/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/:/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_2ecfd' '-shared-libgcc' '-mtune=generic' '-march=x86-64'
+         /opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/collect2 -plugin /opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/liblto_plugin.so -plugin-opt=/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/cc6SjFqC.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_2ecfd /lib/../lib64/crt1.o /lib/../lib64/crti.o /opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/crtbegin.o -L/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0 -L/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../.. -v CMakeFiles/cmTC_2ecfd.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/crtend.o /lib/../lib64/crtn.o
+        collect2 version 9.3.0
+        /usr/bin/ld -plugin /opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/liblto_plugin.so -plugin-opt=/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/cc6SjFqC.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_2ecfd /lib/../lib64/crt1.o /lib/../lib64/crti.o /opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/crtbegin.o -L/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0 -L/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../.. -v CMakeFiles/cmTC_2ecfd.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/crtend.o /lib/../lib64/crtn.o
+        GNU ld version 2.27-44.base.el7
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_2ecfd' '-shared-libgcc' '-mtune=generic' '-march=x86-64'
+        /usr/bin/c++  -v -Wl,-v CMakeFiles/cmTC_2ecfd.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_2ecfd
+        gmake[1]: Leaving directory `/home/webrtc-pro/xrtcserver_v2_16.1/out/CMakeFiles/CMakeScratch/TryCompile-kvQQBR'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/cmake/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:182 (message)"
+      - "/usr/local/cmake/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/opt/gcc9/include/c++/9.3.0/]
+          add: [.]
+          add: [/home/0voice/muduo]
+          add: [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../../include/c++/9.3.0/x86_64-pc-linux-gnu]
+          add: [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../../include/c++/9.3.0/backward]
+          add: [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/include]
+          add: [/usr/local/include]
+          add: [/opt/gcc9/include]
+          add: [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/include-fixed]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/opt/gcc9/include/c++/9.3.0/] ==> [/opt/gcc9/include/c++/9.3.0]
+        skipping relative include dir [.]
+        collapse include dir [/home/0voice/muduo] ==> [/home/0voice/muduo]
+        collapse include dir [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../../include/c++/9.3.0/x86_64-pc-linux-gnu] ==> [/opt/gcc9/include/c++/9.3.0/x86_64-pc-linux-gnu]
+        collapse include dir [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../../include/c++/9.3.0/backward] ==> [/opt/gcc9/include/c++/9.3.0/backward]
+        collapse include dir [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/include] ==> [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/include]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/opt/gcc9/include] ==> [/opt/gcc9/include]
+        collapse include dir [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/include-fixed] ==> [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/include-fixed]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/opt/gcc9/include/c++/9.3.0;/home/0voice/muduo;/opt/gcc9/include/c++/9.3.0/x86_64-pc-linux-gnu;/opt/gcc9/include/c++/9.3.0/backward;/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/include;/usr/local/include;/opt/gcc9/include;/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/include-fixed;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/cmake/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "/usr/local/cmake/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?))("|,| |$)]
+        ignore line: [Change Dir: '/home/webrtc-pro/xrtcserver_v2_16.1/out/CMakeFiles/CMakeScratch/TryCompile-kvQQBR']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/local/cmake/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_2ecfd/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_2ecfd.dir/build.make CMakeFiles/cmTC_2ecfd.dir/build]
+        ignore line: [gmake[1]: Entering directory `/home/webrtc-pro/xrtcserver_v2_16.1/out/CMakeFiles/CMakeScratch/TryCompile-kvQQBR']
+        ignore line: [Building CXX object CMakeFiles/cmTC_2ecfd.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/c++   -v -o CMakeFiles/cmTC_2ecfd.dir/CMakeCXXCompilerABI.cpp.o -c /usr/local/cmake/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/c++]
+        ignore line: [Target: x86_64-pc-linux-gnu]
+        ignore line: [Configured with: ../configure --prefix=/opt/gcc9 --disable-multilib --enable-languages=c c++]
+        ignore line: [Thread model: posix]
+        ignore line: [gcc version 9.3.0 (GCC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_2ecfd.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64']
+        ignore line: [ /opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/cc1plus -quiet -v -D_GNU_SOURCE /usr/local/cmake/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpbase CMakeCXXCompilerABI.cpp -mtune=generic -march=x86-64 -auxbase-strip CMakeFiles/cmTC_2ecfd.dir/CMakeCXXCompilerABI.cpp.o -version -o /tmp/ccvd0GZD.s]
+        ignore line: [GNU C++14 (GCC) version 9.3.0 (x86_64-pc-linux-gnu)]
+        ignore line: [	compiled by GNU C version 9.3.0  GMP version 6.0.0  MPFR version 3.1.1  MPC version 1.0.1  isl version none]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/usr/include/local/SDL2"]
+        ignore line: [ignoring duplicate directory "/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../../include/c++/9.3.0"]
+        ignore line: [ignoring nonexistent directory "/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../../x86_64-pc-linux-gnu/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /opt/gcc9/include/c++/9.3.0/]
+        ignore line: [ .]
+        ignore line: [ /home/0voice/muduo]
+        ignore line: [ /opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../../include/c++/9.3.0/x86_64-pc-linux-gnu]
+        ignore line: [ /opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../../include/c++/9.3.0/backward]
+        ignore line: [ /opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /opt/gcc9/include]
+        ignore line: [ /opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/include-fixed]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [GNU C++14 (GCC) version 9.3.0 (x86_64-pc-linux-gnu)]
+        ignore line: [	compiled by GNU C version 9.3.0  GMP version 6.0.0  MPFR version 3.1.1  MPC version 1.0.1  isl version none]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [Compiler executable checksum: f3377dd21eb3a5dfdf5c1ec99c50b48f]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_2ecfd.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_2ecfd.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccvd0GZD.s]
+        ignore line: [GNU assembler version 2.27 (x86_64-redhat-linux) using BFD version version 2.27-44.base.el7]
+        ignore line: [COMPILER_PATH=/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/:/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/:/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/:/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/:/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/:/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_2ecfd.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64']
+        ignore line: [Linking CXX executable cmTC_2ecfd]
+        ignore line: [/usr/local/cmake/bin/cmake -E cmake_link_script CMakeFiles/cmTC_2ecfd.dir/link.txt --verbose=1]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/c++]
+        ignore line: [COLLECT_LTO_WRAPPER=/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/lto-wrapper]
+        ignore line: [Target: x86_64-pc-linux-gnu]
+        ignore line: [Configured with: ../configure --prefix=/opt/gcc9 --disable-multilib --enable-languages=c c++]
+        ignore line: [Thread model: posix]
+        ignore line: [gcc version 9.3.0 (GCC) ]
+        ignore line: [COMPILER_PATH=/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/:/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/:/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/:/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/:/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/:/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_2ecfd' '-shared-libgcc' '-mtune=generic' '-march=x86-64']
+        link line: [ /opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/collect2 -plugin /opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/liblto_plugin.so -plugin-opt=/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/cc6SjFqC.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_2ecfd /lib/../lib64/crt1.o /lib/../lib64/crti.o /opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/crtbegin.o -L/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0 -L/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../.. -v CMakeFiles/cmTC_2ecfd.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/crtend.o /lib/../lib64/crtn.o]
+          arg [/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/cc6SjFqC.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_2ecfd] ==> ignore
+          arg [/lib/../lib64/crt1.o] ==> obj [/lib/../lib64/crt1.o]
+          arg [/lib/../lib64/crti.o] ==> obj [/lib/../lib64/crti.o]
+          arg [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/crtbegin.o] ==> obj [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/crtbegin.o]
+          arg [-L/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0] ==> dir [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0]
+          arg [-L/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../../lib64] ==> dir [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../../lib64]
+          arg [-L/lib/../lib64] ==> dir [/lib/../lib64]
+          arg [-L/usr/lib/../lib64] ==> dir [/usr/lib/../lib64]
+          arg [-L/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../..] ==> dir [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../..]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_2ecfd.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lm] ==> lib [m]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/crtend.o] ==> obj [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/crtend.o]
+          arg [/lib/../lib64/crtn.o] ==> obj [/lib/../lib64/crtn.o]
+        ignore line: [collect2 version 9.3.0]
+        ignore line: [/usr/bin/ld -plugin /opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/liblto_plugin.so -plugin-opt=/opt/gcc9/libexec/gcc/x86_64-pc-linux-gnu/9.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/cc6SjFqC.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_2ecfd /lib/../lib64/crt1.o /lib/../lib64/crti.o /opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/crtbegin.o -L/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0 -L/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../.. -v CMakeFiles/cmTC_2ecfd.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/crtend.o /lib/../lib64/crtn.o]
+        linker tool for 'CXX': /usr/bin/ld
+        collapse obj [/lib/../lib64/crt1.o] ==> [/lib64/crt1.o]
+        collapse obj [/lib/../lib64/crti.o] ==> [/lib64/crti.o]
+        collapse obj [/lib/../lib64/crtn.o] ==> [/lib64/crtn.o]
+        collapse library dir [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0] ==> [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0]
+        collapse library dir [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../../../lib64] ==> [/opt/gcc9/lib64]
+        collapse library dir [/lib/../lib64] ==> [/lib64]
+        collapse library dir [/usr/lib/../lib64] ==> [/usr/lib64]
+        collapse library dir [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/../../..] ==> [/opt/gcc9/lib]
+        implicit libs: [stdc++;m;gcc_s;gcc;c;gcc_s;gcc]
+        implicit objs: [/lib64/crt1.o;/lib64/crti.o;/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/crtbegin.o;/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0/crtend.o;/lib64/crtn.o]
+        implicit dirs: [/opt/gcc9/lib/gcc/x86_64-pc-linux-gnu/9.3.0;/opt/gcc9/lib64;/lib64;/usr/lib64;/opt/gcc9/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/cmake/share/cmake-3.31/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
+      - "/usr/local/cmake/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
+      - "/usr/local/cmake/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Running the CXX compiler's linker: "/usr/bin/ld" "-v"
+      GNU ld version 2.27-44.base.el7
+...
