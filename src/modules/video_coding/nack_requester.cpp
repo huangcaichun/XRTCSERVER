@@ -170,8 +170,21 @@ int NackRequester::OnReceivedPacket(uint16_t seq_num, bool is_keyframe, bool is_
         return 0;
     }
 
+	// 如果当前的seq_num比我们已经收到最新包的seq_num还要旧
+    // 有可能是一个乱序的包，也有可能是一个重传的包
+    // webrtc::AheadOf(8, 2) == 1
+    // webrtc::AheadOf(65510, 2) == 0
+    
+    uint16_t a = 8;
+    uint16_t b = 2;
+    RTC_LOG(LS_WARNING) << "==========webrtc::AheadOf(8, 2) = " << webrtc::AheadOf(a, b);
+    a = 65510;
+    RTC_LOG(LS_WARNING) << "==========webrtc::AheadOf(65510, 2) = " << webrtc::AheadOf(a, b);
+    
+
 	if (webrtc::AheadOf(newest_seq_num_, seq_num)) {
-		//
+		// 判断seq_num是否已经在等待重传的列表里面
+		// 如果存在, 需要删除掉, 不需要再重传了
 		// An out of order packet has been received.
 		auto nack_list_it = nack_list_.find(seq_num);
 		int nacks_sent_for_packet = 0;
