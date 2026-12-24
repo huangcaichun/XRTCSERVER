@@ -115,10 +115,11 @@ std::vector<uint16_t> NackRequester::GetNackBatch(NackFilterOptions options) {
 
 		bool delay_timed_out =
 			now.ms() - it->second.created_at_time >= send_nack_delay_ms_;
-		bool nack_on_rtt_passed =
-			now.ms() - it->second.sent_at_time >= resend_delay.ms();
-		bool nack_on_seq_num_passed =
-			it->second.sent_at_time == -1 &&
+		// 判断基于定时触发nack的条件是否满足
+		// 保证上一次的重传有充分的时间, 两次重传的间隔设置为rtt时间
+		bool nack_on_rtt_passed = now.ms() - it->second.sent_at_time >= resend_delay.ms();
+		// 判断基于丢包触发nack的条件是否满足
+		bool nack_on_seq_num_passed = it->second.sent_at_time == -1 && 
 			webrtc::AheadOrAt(newest_seq_num_, it->second.send_at_seq_num);
 		if (delay_timed_out && ((consider_seq_num && nack_on_seq_num_passed) ||
 					(consider_timestamp && nack_on_rtt_passed))) {
@@ -146,9 +147,9 @@ int NackRequester::OnReceivedPacket(uint16_t seq_num, bool is_keyframe) {
 
 int NackRequester::OnReceivedPacket(uint16_t seq_num, bool is_keyframe, bool is_recovered) {
     
-    RTC_LOG(LS_WARNING) << "============nack_module, seq_num: " << seq_num
-        << ", is_keyframe: " << is_keyframe
-        << ", is_recovered: " << is_recovered;
+    //RTC_LOG(LS_WARNING) << "============nack_module, seq_num: " << seq_num
+    //    << ", is_keyframe: " << is_keyframe
+    //    << ", is_recovered: " << is_recovered;
     
     
     // TODO(philipel): When the packet includes information whether it is
@@ -175,12 +176,12 @@ int NackRequester::OnReceivedPacket(uint16_t seq_num, bool is_keyframe, bool is_
     // webrtc::AheadOf(8, 2) == 1
     // webrtc::AheadOf(65510, 2) == 0
     
-    uint16_t a = 8;
+    /*uint16_t a = 8;
     uint16_t b = 2;
     RTC_LOG(LS_WARNING) << "==========webrtc::AheadOf(8, 2) = " << webrtc::AheadOf(a, b);
     a = 65510;
     RTC_LOG(LS_WARNING) << "==========webrtc::AheadOf(65510, 2) = " << webrtc::AheadOf(a, b);
-    
+    */
 
 	if (webrtc::AheadOf(newest_seq_num_, seq_num)) {
 		// 判断seq_num是否已经在等待重传的列表里面
@@ -204,6 +205,8 @@ int NackRequester::OnReceivedPacket(uint16_t seq_num, bool is_keyframe, bool is_
         keyframe_list_.insert(seq_num);
     }
 
+	// 避免keyframe_list_长度越来越大, 也需要清理
+	// 如果keyframe_list_中的seq_num已经比较旧了, 可以清理掉
 	// And remove old ones so we don't accumulate keyframes.
     auto it = keyframe_list_.lower_bound(seq_num - kMaxPacketAge);
     if (it != keyframe_list_.begin()) {
@@ -236,23 +239,30 @@ int NackRequester::OnReceivedPacket(uint16_t seq_num, bool is_keyframe, bool is_
 }
 
 void NackRequester::AddPacketsToNack(uint16_t seq_num_start, uint16_t seq_num_end) {
+	// 清理时间比较久的seq_num
+	// 实现了比当前最新的seq_num小于kMaxPacketAge=10000的清理
 	// Remove old packets.
 	auto it = nack_list_.lower_bound(seq_num_end - kMaxPacketAge);
 	nack_list_.erase(nack_list_.begin(), it);
 
+	// 判断添加完新的seq_num之后, nack_list是否超过限制
+	// 1. 计算当前新添加seq_num的个数
 	// If the nack list is too large, remove packets from the nack list until
 	// the latest first packet of a keyframe. If the list is still too large,
 	// clear it and request a keyframe.
 	uint16_t num_new_nacks = webrtc::ForwardDiff(seq_num_start, seq_num_end);
+	// 2. 判断是否超过限制
 	if (nack_list_.size() + num_new_nacks > kMaxNackPackets) {
+		// 超过了限制, 需要清理
 		while (RemovePacketsUntilKeyFrame() &&
-				nack_list_.size() + num_new_nacks > kMaxNackPackets) {
+			nack_list_.size() + num_new_nacks > kMaxNackPackets) {
 		}
-
+		// 尽最大努力清理, 但是仍然无法满足要求, 放弃重传, 直接请求关键帧
 		if (nack_list_.size() + num_new_nacks > kMaxNackPackets) {
 			nack_list_.clear();
 			RTC_LOG(LS_WARNING) << "NACK list full, clearing NACK"
 				" list and requesting keyframe.";
+			// TODO: 直接请求关键帧, 放弃重传请求
 			//keyframe_request_sender_->RequestKeyFrame();
 			return;
 		}
@@ -263,8 +273,8 @@ void NackRequester::AddPacketsToNack(uint16_t seq_num_start, uint16_t seq_num_en
         if (recovered_list_.find(seq_num) != recovered_list_.end()) {
             continue;
         }
-        NackInfo nack_info(seq_num, seq_num + WaitNumberOfPackets(0.5),
-                clock_->TimeInMilliseconds());
+        NackInfo nack_info(seq_num, seq_num + WaitNumberOfPackets(0.5), 
+			clock_->TimeInMilliseconds());
         nack_list_[seq_num] = nack_info;
     }
 }
@@ -281,14 +291,14 @@ bool NackRequester::RemovePacketsUntilKeyFrame() {
 	// Called on worker_thread_.
 	while (!keyframe_list_.empty()) {
 		auto it = nack_list_.lower_bound(*keyframe_list_.begin());
-
 		if (it != nack_list_.begin()) {
 			// We have found a keyframe that actually is newer than at least one
 			// packet in the nack list.
 			nack_list_.erase(nack_list_.begin(), it);
 			return true;
 		}
-
+		// 由于keyframe_list.begin()指向的seq_num比较旧, 没有清理掉nack_list中的
+		// 任何seq_num, 清理掉这个seq_num, 继续下一个keyframe_list元素的清理
 		// If this keyframe is so old it does not remove any packets from the list,
 		// remove it from the list of keyframes and try the next keyframe.
 		keyframe_list_.erase(keyframe_list_.begin());
