@@ -47,7 +47,12 @@ public:
     sigslot::signal1<const std::vector<uint16_t>&> SignalNackSend;
 
 private:
-    enum NackFilterOptions { kSeqNumOnly, kTimeOnly, kSeqNumAndTime };
+    enum NackFilterOptions 
+    { 
+        kSeqNumOnly,   // 基于丢包时触发  
+        kTimeOnly,     // 定时触发   
+        kSeqNumAndTime // 同时触发 
+    };
 
     struct NackInfo {
         NackInfo();
