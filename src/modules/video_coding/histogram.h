@@ -35,8 +35,8 @@ class Histogram {
 
  private:
   // A circular buffer that holds the values that make up the histogram.
-  std::vector<size_t> values_;
-  std::vector<size_t> buckets_;
+  std::vector<size_t> values_;  // 保存样本的原始数据
+  std::vector<size_t> buckets_; // 存放的是每个样本出现的次数
   size_t index_;
 };
 
